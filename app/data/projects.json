@@ -1,0 +1,87 @@
+[
+    {
+      "slug": "projet1",
+      "title": "Projet 1",
+      "cover": "/images/projets/Projet1.png",
+      "city": "Nice",
+      "description": "La composition, rigoureusement géométrique, article la cuisine et la salle à manger autour d 'un noyau ...",
+      "images": [
+        "/images/projets/Projet1.png",
+        "/images/projets/Project22.png",
+        "/images/projets/Project33.png"
+      ]
+    },
+    {
+      "slug": "projet2",
+      "title": "Projet 2",
+      "cover": "/images/projets/Projet2.png",
+      "city": "Dubai",
+      "description": "Dans cet espace d’une précision presque joaillière, la lumière glisse le long de volumes élancés en albâtre lumineux...",
+      "images": [
+        "/images/projets/Projet2.png",
+        "/images/projets/33.png",
+        "/images/projets/44.png"
+      ]
+    },
+    {
+      "slug": "projet3",
+      "title": "Projet 3",
+      "cover": "/images/projets/Projet3.png",
+      "city": "Singapore",
+      "description": "Dans cet écrin aux proportions mesurées, la lumière glisse sur les parois de bronze patiné, révélant un miroitement chaud et envoûtant.",
+      "images": [
+        "/images/projets/Projet3.png",
+        "/images/projets/prj3.png",
+        "/images/projets/prj4.png"
+      ]
+    },
+    {
+      "slug": "projet4",
+      "title": "Projet 4",
+      "cover": "/images/projets/Projet4.png",
+      "city": "Kuwait",
+      "description": "Dans cette alcôve feutrée, l’exotisme rencontre l’élégance Art Déco. Les murs, tendus d’un vert profond à motifs damassés",
+      "images": [
+        "/images/projets/Projet4.png",
+        "/images/projets/59.png",
+        "/images/projets/60.png"
+      ]
+    },
+    {
+      "slug": "projet5",
+      "title": "Projet 5",
+      "cover": "/images/projets/123.png",
+      "city": "Beaulieu-Sur-Mer",
+      "description": "Dans cette chambre, les façades...",
+      "images": [
+        "/images/projets/A1.png",
+        "/images/projets/A2.png",
+        "/images/projets/A3.png"
+      ]
+    },
+    {
+      "slug": "projet6",
+      "title": "Projet 6",
+      "cover": "/images/projets/Projet6.png",
+      "city": "Monaco",
+      "description": "Le mobilier, conçu sur mesure...",
+      "images": [
+        "/images/projets/Projet6.png",
+        "/images/projets/66.png",
+        "/images/projets/77.png"
+      ]
+    },
+    {
+      "slug": "projet7",
+      "title": "Projet 7",
+      "cover": "/images/projets/Projet7.png",
+      "city": "Monaco",
+      "description": "Dans cette chambre baignée...",
+      "images": [
+        "/images/projets/Projet7.png",
+        "/images/projets/666.png",
+        "/images/projets/777.png"
+      ]
+    }
+  ]
+  

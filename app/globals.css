@@ -1,26 +1,49 @@
-@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
+/* Variables perso */
 :root {
   --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --foreground: #000000;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+}
+
+@media (max-width: 768px) {
+  .univers-grid,
+  .univers-triple,
+  .univers-double {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 95%;
+    margin: auto;
+  }
+
+  .univers-hero-imgs {
+    flex-direction: column;
+  }
+
+  .univers-hero-imgs img {
+    width: 100%;
+    height: auto;
+  }
+
+  .univers-big-img {
+    width: 100% !important;
+    height: auto !important;
+  }
+
+  .univers-section {
+    width: 95% !important;
+  }
+
+  h1 {
+    font-size: 45px !important;
+    line-height: 50px !important;
+  }
 }

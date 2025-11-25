@@ -1,0 +1,51 @@
+{
+    "hero": {
+      "image": "/images/univers/1.jpg",
+      "title": "UNE ALLIANCE ENTRE TRADITION ET EXCELLENCE ARTISANALE"
+    },
+  
+    "sections": [
+      {
+        "type": "text+two",
+        "text": [
+          "Exquisse est un atelier de design d’intérieur et de création artisanale basé à Monaco. Créé et dirigé par Florent Bosello, cet atelier est spécialisé dans le design haut de gamme, proposant des projets exclusifs réalisés en collaboration avec la Maison Rossi.",
+          "Installé entre Cannes et Monaco, les designers d’Exquisse Annabelle Dermo Rappaport offrent une vision sur mesure, pensée comme des lieux de vie d’exception, porteurs d’émotion et d’identité."
+        ],
+        "images": [
+          "/images/univers/2.png",
+          "/images/univers/3.png"
+        ]
+      },
+  
+      {
+        "type": "image+text",
+        "image": "/images/univers/6.png",
+        "text": "Chaque projet Exquisse est une histoire sur mesure, conçue en fonction de celui qui le reçoit. Notre approche transforme la pureté d’un style, d’une architecture, d’un espace en une émotion précise. C’est une manière d’habiter, de vos intentions, de votre vision."
+      },
+  
+      {
+        "type": "two",
+        "images": [
+          "/images/univers/5.png",
+          "/images/univers/6.png"
+        ]
+      },
+  
+      {
+        "type": "approche",
+        "title": "UNE APPROCHE HUMAINE",
+        "subtitle": "L’émotion au cœur de la création",
+        "image": "/images/univers/88.jpg",
+        "text": "Issus d’un environnement où la transmission, le geste et la matière sont essentiels, nous plaçons au cœur de chaque création vos inspirations, vos souvenirs, l’authenticité d’un lieu, afin que le travail de la matière révèle une émotion sincère, unique et profonde."
+      },
+  
+      {
+        "type": "two",
+        "images": [
+          "/images/univers/univers_06.png",
+          "/images/univers/univers_07.png"
+        ]
+      }
+    ]
+  }
+  
